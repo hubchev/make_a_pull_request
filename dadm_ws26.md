@@ -14,3 +14,5 @@ which appears like that:
 [heidi47](https://github.com/heidi47): [Version Control and RStudio](https://heidi47.github.io)
 
 [NinaSchenk](https://github.com/NinaSchenk): [R Control Flow Statements and Flow Charts](https://ninaschenk.github.io/handout%20r.html)
+
+[josecayllahua](https://github.com/josecayllahua): [Why Data Cleaning Matters: Methods and Tools in R](https://github.com/josecayllahua/jose-cayllahua-data-cleaning-r)
