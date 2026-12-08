@@ -14,3 +14,4 @@ which appears like that:
 [heidi47](https://github.com/heidi47): [Version Control and RStudio](https://heidi47.github.io)
 
 [NinaSchenk](https://github.com/NinaSchenk): [R Control Flow Statements and Flow Charts](https://ninaschenk.github.io/handout%20r.html)
+[liviastefiany](https://github.com/liviastefiany): [Handling Duplicates in Data: Challenges and Solutions](https://liviastefiany.github.io/DuplicateData_livia/)
