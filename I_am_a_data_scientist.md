@@ -56,6 +56,8 @@ Please put your first and second name here, link it to your GitHub profile, and 
 * [Anvith Amin](https://github.com/anvitho07): *The Political Economy of Industrial Policy*
 * [Manjunath Mallikarjun Kendhuli](https://github.com/manjumk3108): *The Political Economy of Industrial Policy*
 * *\[Bhupender Singh](https://github.com/Bhupender711): \_Text as Data in Economic Analysis\_*
+* [Bhawna Kanojia ](https://github.com/bhawnakanojia26-T): * Interactive Business Analytics Using R and Shiny: The Radiant Package* 
+
 
 Thanks.
 
